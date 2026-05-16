@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/alinaplcvch/labs_tpu_2sem/laba_6/build",
+  "command": "/usr/bin/c++  -I/Users/alinaplcvch/labs_tpu_2sem/laba_6/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/MatrixProject.dir/src/main.cpp.o -c /Users/alinaplcvch/labs_tpu_2sem/laba_6/src/main.cpp",
+  "file": "/Users/alinaplcvch/labs_tpu_2sem/laba_6/src/main.cpp",
+  "output": "CMakeFiles/MatrixProject.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/alinaplcvch/labs_tpu_2sem/laba_6/build",
+  "command": "/usr/bin/c++  -I/Users/alinaplcvch/labs_tpu_2sem/laba_6/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/MatrixProject.dir/src/Matrix.cpp.o -c /Users/alinaplcvch/labs_tpu_2sem/laba_6/src/Matrix.cpp",
+  "file": "/Users/alinaplcvch/labs_tpu_2sem/laba_6/src/Matrix.cpp",
+  "output": "CMakeFiles/MatrixProject.dir/src/Matrix.cpp.o"
+},
+{
+  "directory": "/Users/alinaplcvch/labs_tpu_2sem/laba_6/build",
+  "command": "/usr/bin/c++  -I/Users/alinaplcvch/labs_tpu_2sem/laba_6/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/MatrixProject.dir/src/SquareMatrix.cpp.o -c /Users/alinaplcvch/labs_tpu_2sem/laba_6/src/SquareMatrix.cpp",
+  "file": "/Users/alinaplcvch/labs_tpu_2sem/laba_6/src/SquareMatrix.cpp",
+  "output": "CMakeFiles/MatrixProject.dir/src/SquareMatrix.cpp.o"
+}
+]

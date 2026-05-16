@@ -1,0 +1,3 @@
+/Users/alinaplcvch/labs_tpu_2sem/laba_6/build/CMakeFiles/MatrixProject.dir
+/Users/alinaplcvch/labs_tpu_2sem/laba_6/build/CMakeFiles/edit_cache.dir
+/Users/alinaplcvch/labs_tpu_2sem/laba_6/build/CMakeFiles/rebuild_cache.dir
